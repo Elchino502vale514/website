@@ -10,5 +10,8 @@
     "postcss-cli": "^11.0.0",
     "rtlcss": "^4.3.0"
   },
-  "spelling": "cSpell:ignore docsy pkgs -"
+  "spelling": "cSpell:ignore docsy pkgs -",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
 }
